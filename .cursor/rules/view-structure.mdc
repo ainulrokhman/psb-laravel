@@ -1,0 +1,32 @@
+---
+alwaysApply: true
+---
+
+Rule Name: view_structure
+Description:
+View menggunakan struktur:
+
+-   layouts/main.blade.php: Layout utama
+-   sidebar/: admin.blade.php, staff.blade.php, member.blade.php
+-   Metronic style
+-   JavaScript untuk AJAX operations
+-   perhatikan struktur template layout (push js, page title dll)
+-   Gunakan database serverside (contoh pada admin/santri)
+-   jangan pernah tambahkan cdn
+
+Content Structure:
+
+-   Jangan gunakan header untuk section content utama (sudah ada pada layout utama)
+-   Indentasi konsisten (4 spaces)
+
+JavaScript Structure:
+
+-   Gunakan @push('scripts') bukan @section('scripts')
+-   Jangan gunakan @section('title') kecuali diperlukan
+-   Gunakan try-catch untuk error handling
+-   Indentasi JavaScript konsisten (4 spaces)
+-   Fungsi backward compatibility untuk kompatibilitas
+
+notifikasi
+
+-   sweetalert dan pakai asset yang sudah ada

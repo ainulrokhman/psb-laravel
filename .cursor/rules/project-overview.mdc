@@ -1,0 +1,11 @@
+---
+alwaysApply: true
+---
+
+Rule Name: project_overview
+Description:
+Proyek ini adalah sistem PSB (Penerimaan Santri Baru) untuk Istiqomah Sambas dengan fitur referral.
+
+-   Framework: Laravel 10
+-   Database: MySQL
+-   Authentication: Session-based (bukan Laravel Auth)
